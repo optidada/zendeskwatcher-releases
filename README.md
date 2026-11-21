@@ -15,7 +15,7 @@ changes on your own tickets, and about customers waiting on colleagues' tickets 
    which asks for admin rights once. If you can't approve that, ask IT to install the
    *.NET 10 Desktop Runtime (x64)*.
 4. **Sign in.** Settings opens with a short guide (sign in, groups, working hours, colleagues). The subdomain (the part before `.zendesk.com` in the address you use for Zendesk) is usually filled in already; otherwise enter it. Click **Sign in**. You sign in with Okta as usual.
-5. **Pick your groups** under *Groups*, set your working hours under *Notifications*, choose whose tickets you cover under *Colleagues*, and click **Save**.
+5. **Pick your groups** under *Groups*, set your working hours under *Notifications*, choose whose tickets you cover under *Colleagues*. Settings save by themselves; close the window when you're done.
 
 That's it. The app starts with Windows (you can turn that off in Settings) and updates itself: when a new version
 is ready, you get a notification: click it to restart and update now, or it installs on the next start.
@@ -26,6 +26,8 @@ is ready, you get a notification: click it to restart and update now, or it inst
 - Green icon: watching (hover for how many unassigned tickets are waiting). Gray: not signed in, or a problem
   (hover for details).
 - **Take it** on a new-ticket notification assigns the ticket to you and opens it.
+- Point at the **history icon** on a notification to see the ticket's timeline: who did what, and when.
+- Want to keep a notification aside? **Drag** it anywhere: it stays there until you close it.
 - **Catch up** greets you when the app starts: what still needs you since you stopped working last time, and your
   tickets by status. It also comes by itself when your working day starts, and from the tray menu at any time.
 - Wondering why you got a notification, or didn't? Settings → **How it works** explains the rules.
