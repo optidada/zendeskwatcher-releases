@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Zendesk Watcher · Signed in</title>
+<style>
+  body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center;
+         font-family: "Segoe UI", system-ui, -apple-system, sans-serif; background: #f3f3f3; color: #1f2328; }
+  main { background: #fff; border-radius: 12px; padding: 32px 40px; max-width: 420px; box-shadow: 0 2px 12px rgba(0,0,0,.08); }
+  h1 { font-size: 20px; margin: 0 0 8px; }
+  p { margin: 0; line-height: 1.5; color: #57606a; }
+  @media (prefers-color-scheme: dark) {
+    body { background: #1b1b1b; color: #e6e6e6; } main { background: #262626; box-shadow: none; } p { color: #a8a8a8; }
+  }
+</style>
+</head>
+<body>
+<!-- Where Zendesk sends the sign-in after "Allow". Zendesk Watcher catches this address in its own window before it
+     loads, so this page normally never shows. No scripts: nothing here reads or sends the address. -->
+<main>
+  <h1>You're signed in to Zendesk Watcher</h1>
+  <p>You can close this window and go back to the app.</p>
+</main>
+</body>
+</html>
