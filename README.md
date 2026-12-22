@@ -9,8 +9,7 @@ Prefer one small window to notifications? The **Radar** lists what needs you, in
 1. **Download** the installer:
    [ZendeskWatcherApp-win-Setup.exe](https://github.com/optidada/zendeskwatcher-releases/releases/latest/download/ZendeskWatcherApp-win-Setup.exe)
    (always the newest version; release notes on the [latest release](https://github.com/optidada/zendeskwatcher-releases/releases/latest) page). No GitHub account needed.
-2. **Run it.** Windows may say *"Windows protected your PC"* because the installer isn't signed yet. Click
-   **More info → Run anyway**.
+2. **Run it.** If Windows still says *"Windows protected your PC"*, click **More info → Run anyway**.
 3. **Allow the .NET install if asked.** If your PC doesn't have the .NET 10 Desktop Runtime yet, Setup installs it,
    which asks for admin rights once. If you can't approve that, ask IT to install the
    *.NET 10 Desktop Runtime (x64)*.
