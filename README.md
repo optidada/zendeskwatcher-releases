@@ -41,4 +41,4 @@ by itself when you're not busy, and what's new is shown at most once a week.
 it's emailed to Daniel Dahlin from your Outlook, with your log attached if you like (it helps when something doesn't
 work). Or tell him on Teams.
 
-**Uninstall:** Windows Settings → Apps → Zendesk Watcher.
+**Uninstall:** Windows Settings → Apps → Zendesk Watcher. It asks whether to keep your settings or delete everything the app saved.
