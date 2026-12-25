@@ -31,6 +31,9 @@ by itself when you're not busy, and what's new is shown at most once a week.
 - **Take it** on a new-ticket notification assigns the ticket to you and opens it; **▾** next to it suggests a colleague.
 - Point at the **history icon** on a notification to see the ticket's timeline: who did what, and when.
 - **Star** a client (★ on the client line) to hear about all their tickets, in any group.
+- **Sharing your screen?** Others don't see your notifications or the Radar, and screenshots leave them out too. To show
+  the app to someone, switch that off under Notifications → Behavior.
+- Right-click the app in the taskbar or the Start menu for *Catch up*, *Pause notifications* and *Settings*.
 - **Drag** a notification anywhere to keep it: it stays there until you close it. A right-click closes one, a
   middle-click closes all.
 - Set your working hours under General: outside them, notifications wait for your Catch up.
