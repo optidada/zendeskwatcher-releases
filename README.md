@@ -13,8 +13,8 @@ Prefer one small window to notifications? The **Radar** lists what needs you, in
 3. **Allow the .NET install if asked.** If your PC doesn't have the .NET 10 Desktop Runtime yet, Setup installs it,
    which asks for admin rights once. If you can't approve that, ask IT to install the
    *.NET 10 Desktop Runtime (x64)*.
-4. **Sign in.** Settings opens with a short guide. The subdomain (the part before `.zendesk.com` in the address you use
-   for Zendesk) is usually filled in already; otherwise enter it. Click **Sign in** and sign in with your usual company login.
+4. **Sign in.** Settings opens with a short guide. Enter the subdomain (the part before `.zendesk.com` in the address you
+   use for Zendesk), click **Sign in** and sign in with your usual company login.
 5. **Follow the guide:** tick the groups you work in (up to 5), then clients, products, which notifications you want,
    colleagues you cover, notifications or the Radar, and the app theme. Settings save by themselves; close the window when you're done.
 
