@@ -31,6 +31,7 @@ by itself when you're not busy, and what's new is shown at most once a week.
 - **Take it** on a new-ticket notification assigns the ticket to you and opens it; **▾** next to it suggests a colleague.
 - Point at the **history icon** on a notification to see the ticket's timeline: who did what, and when.
 - **Star** a client (★ on the client line) to hear about all their tickets in that group, whoever has them.
+- **Small photos on a new ticket** show which colleagues have it open in Zendesk right now; a pencil means they're editing it.
 - **Optimizely incidents** and ongoing maintenance from the status site show on the Radar, and major incidents notify you once. Switch it off under
   Notifications → Look.
 - **Sharing your screen?** Others don't see your notifications or the Radar, and screenshots leave them out too. To show
