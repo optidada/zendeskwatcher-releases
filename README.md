@@ -18,7 +18,7 @@ Prefer one small window to notifications? The **Radar** lists what needs you, in
 5. **Follow the guide:** tick the groups you work in (up to 5), then clients, products, which notifications you want,
    colleagues you cover, notifications or the Radar, and the app theme. Settings save by themselves; close the window when you're done.
 
-That's it. The app starts with Windows (you can turn that off under General) and updates itself: a new version installs
+That's it. The app starts with Windows and has a shortcut on your desktop (you can turn both off under General). It updates itself: a new version installs
 by itself when you're not busy, and what's new is shown at most once a week.
 
 **Tips**
@@ -30,6 +30,7 @@ by itself when you're not busy, and what's new is shown at most once a week.
   working last time. Ctrl+Alt+Z any time; Ctrl+Alt+P pauses or resumes notifications.
 - **Take it** on a new-ticket notification assigns the ticket to you and opens it; **▾** next to it suggests a colleague.
 - Point at the **history icon** on a notification to see the ticket's timeline: who did what, and when.
+- **The Jira logo** on a ticket means it has Jira issues: point at it to see their titles and statuses, click one to open it.
 - **Star** a client (★ on the client line) to hear about all their tickets in that group, whoever has them.
 - **Small photos on a new ticket** show which colleagues have it open in Zendesk right now; a pencil means they're editing it.
 - **Optimizely incidents** and ongoing maintenance from the status site show on the Radar, and major incidents notify you once. Switch it off under
