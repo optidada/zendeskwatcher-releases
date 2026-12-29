@@ -40,7 +40,7 @@ by itself when you're not busy, and what's new is shown at most once a week.
 - **Drag** a notification anywhere to keep it: it stays there until you close it. A right-click closes one, a
   middle-click closes all.
 - Set your working hours under General: outside them, notifications wait for your Catch up.
-- New tickets have a soft chime; the rest are silent to begin with. Pick sounds under Notifications → Sound.
+- New tickets have a soft chime; the rest are silent at first. Pick sounds and the volume under Notifications → Sound.
 - Wondering why you got a notification, or didn't? Settings → **How it works** explains the rules.
 
 **Problems or ideas?** *Send feedback* (tray menu, or Settings → General → Updates & feedback): write your message, and
