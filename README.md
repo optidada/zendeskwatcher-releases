@@ -1,8 +1,8 @@
-# Installing Zendesk Watcher
+# Installing ZDWatcher
 
-Downloads and release notes for Zendesk Watcher.
+Downloads and release notes for ZDWatcher.
 
-Zendesk Watcher sits in the Windows tray and notifies you about new unassigned tickets in the groups you pick, about
+ZDWatcher sits in the Windows tray and notifies you about new unassigned tickets in the groups you pick, about
 changes on your own tickets, and about clients waiting on colleagues' tickets while those colleagues are off work or away.
 Prefer one small window to notifications? The **Radar** lists what needs you, instead of notifications or beside them.
 
@@ -13,10 +13,9 @@ Prefer one small window to notifications? The **Radar** lists what needs you, in
 3. **Allow the .NET install if asked.** If your PC doesn't have the .NET 10 Desktop Runtime yet, Setup installs it,
    which asks for admin rights once. If you can't approve that, ask IT to install the
    *.NET 10 Desktop Runtime (x64)*.
-4. **Sign in.** Settings opens with a short guide. Enter the subdomain (the part before `.zendesk.com` in the address you
-   use for Zendesk), click **Sign in** and sign in with your usual company login.
-5. **Follow the guide:** tick the groups you work in (up to 5), then clients, products, which notifications you want,
-   colleagues you cover, notifications or the Radar, and the app theme. Settings save by themselves; close the window when you're done.
+4. **Choose how to start.** A welcome window opens. Pick a theme, and notifications, the Radar or both.
+5. **Click "Automatic"** and sign in with your usual company login. The app finds the groups you work in and starts.
+   Or click **Manual** to go through the settings step by step. You can change everything later in Settings.
 
 That's it. The app starts with Windows and has a shortcut on your desktop (you can turn both off under General). It updates itself: a new version installs
 by itself when you're not busy, and what's new is shown at most once a week.
@@ -48,4 +47,4 @@ by itself when you're not busy, and what's new is shown at most once a week.
 it's emailed to Daniel Dahlin from your Outlook, with your log attached if you like (it helps when something doesn't
 work). Or tell him on Teams.
 
-**Uninstall:** Windows Settings → Apps → Zendesk Watcher. It asks first whether to keep your settings or delete everything the app saved, and you can still cancel.
+**Uninstall:** Windows Settings → Apps → ZDWatcher. It asks first whether to keep your settings or delete everything the app saved, and you can still cancel.
