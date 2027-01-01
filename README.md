@@ -31,7 +31,8 @@ by itself when you're not busy, and what's new is shown at most once a week.
 - Point at the **history icon** on a notification to see the ticket's timeline: who did what, and when.
 - **The Jira logo** on a ticket means it has Jira issues: point at it to see their titles and statuses, click one to open it.
 - **Star** a client (★ on the client line) to hear about all their tickets in that group, whoever has them.
-- **Small photos on a new ticket** show which colleagues have it open in Zendesk right now; a pencil means they're editing it.
+- **Small photos on a new ticket** show which colleagues have it open in Zendesk right now, or are reading its messages on the
+  Radar; a pencil means they're editing it.
 - **Optimizely incidents** and ongoing maintenance from the status site show on the Radar, and major incidents notify you once. Switch it off under
   Notifications → Look.
 - **Sharing your screen?** Others don't see your notifications or the Radar, and screenshots leave them out too. To show
