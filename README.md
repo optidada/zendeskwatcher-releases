@@ -14,7 +14,8 @@ Prefer one small window to notifications? The **Radar** lists what needs you, in
    which asks for admin rights once. If you can't approve that, ask IT to install the
    *.NET 10 Desktop Runtime (x64)*.
 4. **Choose how to start.** A welcome window opens. Pick a theme, and notifications, the Radar or both.
-5. **Click "Automatic"** and sign in with your usual company login. The app finds the groups you work in and starts.
+5. **Click "Automatic"** and sign in with your usual company login. The app picks your groups, priorities and
+   colleagues to cover from your recent tickets, and starts.
    Or click **Manual** to go through the settings step by step. You can change everything later in Settings.
 
 That's it. The app starts with Windows and has a shortcut on your desktop (you can turn both off under General). It updates itself: a new version installs
@@ -33,6 +34,7 @@ by itself when you're not busy, and what's new is shown at most once a week.
 - **Star** a client (★ on the client line) to hear about all their tickets in that group, whoever has them.
 - **Small photos on a new ticket** show which colleagues have it open in Zendesk right now, or are reading its messages on the
   Radar; a pencil means they're editing it.
+- Want the Radar out of the way? Dock it, and let it **hide until you point at it** (Notifications → Behavior).
 - **Optimizely incidents** and ongoing maintenance from the status site show on the Radar, and major incidents notify you once. Switch it off under
   Notifications → Look.
 - **Sharing your screen?** In a call, others don't see your notifications or the Radar. The app knows you're in one when
@@ -40,7 +42,7 @@ by itself when you're not busy, and what's new is shown at most once a week.
 - Right-click the app in the taskbar or the Start menu for *Catch up*, *Pause notifications* and *Settings*.
 - **Drag** a notification anywhere to keep it: it stays there until you close it. A right-click closes one, a
   middle-click closes all.
-- Set your working hours under General: outside them, notifications wait for your Catch up.
+- Set your working hours under General: outside them, notifications wait for your Catch up. Your Zendesk time zone is there too.
 - New tickets have a soft chime; the rest are silent at first. Pick sounds and the volume under Notifications → Sound.
 - Wondering why you got a notification, or didn't? Settings → **How it works** explains the rules.
 
