@@ -35,8 +35,8 @@ by itself when you're not busy, and what's new is shown at most once a week.
   Radar; a pencil means they're editing it.
 - **Optimizely incidents** and ongoing maintenance from the status site show on the Radar, and major incidents notify you once. Switch it off under
   Notifications → Look.
-- **Sharing your screen?** Others don't see your notifications or the Radar, and screenshots leave them out too. To show
-  the app to someone, switch that off under Notifications → Behavior.
+- **Sharing your screen?** In a call, others don't see your notifications or the Radar. The app knows you're in one when
+  your microphone or camera is in use. To show the app to someone, switch that off under Notifications → Behavior.
 - Right-click the app in the taskbar or the Start menu for *Catch up*, *Pause notifications* and *Settings*.
 - **Drag** a notification anywhere to keep it: it stays there until you close it. A right-click closes one, a
   middle-click closes all.
